@@ -8,6 +8,8 @@ manifest:
       url-base: https://github.com/englmaxi
     - name: urob
       url-base: https://github.com/urob
+    - name: ykiewang
+      url-base: https://github.com/ykiewang
   projects:
     - name: zmk
       remote: zmkfirmware
@@ -22,5 +24,8 @@ manifest:
     - name: zmk-tri-state
       remote: urob
       revision: c08969627245adeddbcdb6dfc1a4c167c04160e2
+    - name: zmk-keybeacon
+      remote: ykiewang
+      revision: v1.2.1
   self:
     path: config
